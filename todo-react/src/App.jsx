@@ -31,7 +31,7 @@ function App() {
     setErrorDetail('');
     setConnectionStatus({
       state: 'connected',
-      message: '백엔드 서버 연결됨 (localhost:5000)',
+      message: `백엔드 서버 연결됨 (${import.meta.env.VITE_API_BASE_URL || 'https://vibe-todo-yangmi-7b6afcdd2ebe.herokuapp.com'})`,
     });
   }, []);
 

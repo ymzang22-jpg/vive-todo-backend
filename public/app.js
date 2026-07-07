@@ -1,4 +1,5 @@
-const API_URL = '/api/todos';
+const API_BASE_URL = window.location.origin;
+const API_URL = `${API_BASE_URL}/api/todos`;
 
 const addForm = document.getElementById('addForm');
 const todoInput = document.getElementById('todoInput');
@@ -37,7 +38,7 @@ function showError(action, error) {
 
 function clearError() {
   errorDetail.classList.add('hidden');
-  setConnectionStatus('connected', '백엔드 서버 연결됨 (localhost:5000)');
+  setConnectionStatus('connected', `백엔드 서버 연결됨 (${API_BASE_URL})`);
 }
 
 async function apiRequest(url, options = {}) {

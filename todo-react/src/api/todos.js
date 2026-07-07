@@ -1,4 +1,6 @@
-const API_URL = '/api/todos';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'https://vibe-todo-yangmi-7b6afcdd2ebe.herokuapp.com';
+const API_URL = `${API_BASE_URL}/api/todos`;
 
 async function apiRequest(url, options = {}) {
   const response = await fetch(url, {
